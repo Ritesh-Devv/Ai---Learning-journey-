@@ -1,2 +1,15 @@
-# Ai---Learning-journey-
-I am an aspiring developer focused on Artificial Intelligence, game development, and building innovative technology products. I am currently learning and actively building projects on GitHub to improve my skills.  My long-term goal is to create impactful AI solutions and build a scalable tech company.
+# AI Learning Journey
+
+I am currently learning Artificial Intelligence, Machine Learning, and building innovative projects.
+
+## Goals
+- Learn AI fundamentals
+- Build real-world projects
+- Create a tech company in the future
+
+## Projects (Upcoming)
+- AI chatbot
+- Game development ideas
+- Automation tools
+
+This repository will track my progress and projects.
